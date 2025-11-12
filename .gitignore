@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+.venv/
+*.pyc
+*.pyo
+
+# Modelos y binarios pesados
+*.h5
+*.keras
+*.ckpt
+*.pb
+tensorflow-2.0/
